@@ -1,0 +1,412 @@
+.app-container {
+  min-height: 100vh;
+  background-color: #e8e8e8;
+  padding: 20px;
+}
+
+.habit-tracker {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #4a4a4a;
+  border-radius: 8px;
+  padding: 30px;
+  color: white;
+}
+
+.habit-tracker h1 {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.tracker-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  background-color: #7a7a7a;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.update-section {
+  background-color: #a8a8a8;
+  padding: 30px 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+}
+
+.update-section h2 {
+  color: white;
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.add-data-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.add-data-btn:hover {
+  background-color: #45a049;
+}
+
+.charts-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.chart-container {
+  background-color: transparent;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.chart-container h3 {
+  color: white;
+  font-size: 1.2rem;
+  font-style: italic;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.legend-color {
+  width: 15px;
+  height: 15px;
+  border-radius: 3px;
+}
+
+.top-habits-section {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.top-habits-section h3 {
+  color: #666;
+  font-size: 1.2rem;
+  font-style: italic;
+  margin-bottom: 20px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.recent-completions {
+  margin-top: 30px;
+}
+
+.recent-completions h2 {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.completion-list {
+  background-color: transparent;
+  border-radius: 8px;
+}
+
+.completion-item {
+  background-color: #f5f5f5;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #333;
+}
+
+.completion-info {
+  flex: 1;
+}
+
+.completion-description {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 5px;
+  font-weight: 400;
+}
+
+.completion-habits {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.completion-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.completion-date {
+  color: #ff9800;
+  font-size: 0.9rem;
+  margin-right: 15px;
+  font-weight: 500;
+}
+
+.icon-btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+  width: 40px;
+  height: 40px;
+}
+
+.icon-btn:hover {
+  opacity: 0.9;
+}
+
+.delete-btn {
+  background-color: #ff5252;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #ff1744;
+}
+
+.edit-btn {
+  background-color: #ffc107;
+  color: white;
+}
+
+.edit-btn:hover {
+  background-color: #ffa000;
+}
+
+.no-progress {
+  color: #999;
+  font-style: italic;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-content h2 {
+  color: #333;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.habit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: #666;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.form-group input[type="date"],
+.form-group input[type="text"] {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkbox-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.checkbox-item label {
+  color: #333;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.submit-btn,
+.cancel-btn,
+.update-btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.submit-btn,
+.update-btn {
+  background-color: #2196f3;
+  color: white;
+}
+
+.submit-btn:hover,
+.update-btn:hover {
+  opacity: 0.9;
+}
+
+.cancel-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.cancel-btn:hover {
+  opacity: 0.9;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .tracker-content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .charts-section {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .tracker-content {
+    grid-template-columns: 1fr;
+  }
+
+  .charts-section {
+    grid-column: 1;
+    flex-direction: column;
+  }
+
+  .habit-tracker {
+    padding: 20px;
+  }
+
+  .habit-tracker h1 {
+    font-size: 1.5rem;
+  }
+
+  .completion-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .completion-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-container {
+    padding: 10px;
+  }
+
+  .habit-tracker {
+    padding: 15px;
+  }
+
+  .tracker-content {
+    padding: 15px;
+  }
+
+  .update-section {
+    padding: 20px 15px;
+  }
+
+  .modal-content {
+    padding: 20px;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+  }
+}
